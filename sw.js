@@ -1,4 +1,4 @@
-const CACHE = "block-puzzle-v1";
+const CACHE = "block-puzzle-v2";
 const ASSETS = [
   "./",
   "./index.html",
